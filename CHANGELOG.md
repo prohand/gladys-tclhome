@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.0.5] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [0.0.4] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -38,7 +42,8 @@ All notable changes to this integration are documented here. The format follows
 - "Test the connection" button in the configuration screen.
 - English, French, German and Spanish texts and documentation.
 
-[Unreleased]: https://github.com/prohand/gladys-tclhome/compare/v0.0.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-tclhome/compare/v0.0.5...HEAD
+[0.0.5]: https://github.com/prohand/gladys-tclhome/compare/v0.0.4...v0.0.5
 [0.0.4]: https://github.com/prohand/gladys-tclhome/compare/v0.0.3...v0.0.4
 [0.0.3]: https://github.com/prohand/gladys-tclhome/compare/v0.0.2...v0.0.3
 [0.0.2]: https://github.com/prohand/gladys-tclhome/compare/v0.0.1...v0.0.2
